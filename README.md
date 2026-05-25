@@ -9,6 +9,18 @@
   Built natively for iOS 26. Local-only by default.
 </p>
 
+<p align="center">
+  <a href="https://darth-aziz.github.io/Privacy-Policy-Mudawwin/">Privacy Policy</a>
+  ·
+  <a href="docs/prd.md">PRD</a>
+  ·
+  <a href="docs/design-system.md">Design System</a>
+  ·
+  <a href="docs/accessibility.md">Accessibility</a>
+  ·
+  <a href="docs/build-guide.pdf">Build Guide (PDF)</a>
+</p>
+
 ---
 
 ## About the app
@@ -31,13 +43,24 @@
 - Designed for Dynamic Type (XS – AX5) and the iOS 26 Liquid Glass aesthetic
 - Right-to-left content support for Arabic and other RTL scripts
 
+## Documentation
+
+This repo also publishes the public-facing parts of Mudawwin's product and design documentation:
+
+| Document | What's in it |
+|---|---|
+| [**PRD**](docs/prd.md) | Product vision, goals, personas, user stories, MVP scope, roadmap |
+| [**Design System**](docs/design-system.md) | Color, typography, spacing &amp; corner-radius tokens, components, screen specs, Liquid Glass rules |
+| [**Accessibility**](docs/accessibility.md) | Accessibility Nutrition Label claims — VoiceOver, Dynamic Type, contrast, Reduce Motion, Reduce Transparency |
+| [**Build Guide (PDF)**](docs/build-guide.pdf) | 15-page overview of how Mudawwin is structured and built |
+
 ## Privacy
 
 Mudawwin does not collect, transmit, or sell any of your data. Everything you write stays on your device.
 
-The full policy is in **[PRIVACY.md](PRIVACY.md)** and is also published on GitHub Pages at:
+The full policy is in **[PRIVACY.md](PRIVACY.md)** and is published as a single-page site at:
 
-`https://darth-aziz.github.io/Privacy-Policy-Mudawwin/`
+**https://darth-aziz.github.io/Privacy-Policy-Mudawwin/**
 
 ## Contact
 
