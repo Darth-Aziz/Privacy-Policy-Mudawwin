@@ -1,32 +1,44 @@
-Privacy Policy — Mudawwin (مُدوّن)
-Effective May 25, 2026
+<p align="center">
+  <img src="icon.png" alt="Mudawwin app icon" width="160" height="160">
+</p>
 
-Short version
+<h1 align="center">Mudawwin (مُدوّن)</h1>
+
+<p align="center">
+  A lite, Notion-style personal notes &amp; tasks app for iPhone.<br>
+  Built natively for iOS 26. Local-only by default.
+</p>
+
+---
+
+## About the app
+
+**Mudawwin** is a fast, private, Arabic-aware notes and tasks app for iPhone. It uses a per-block editor inspired by Notion — every paragraph, heading, to-do, list item, quote, and code block is its own focused unit. Notes stay on your device by default, and the editor renders Arabic right-to-left correctly out of the box.
+
+- **Platform:** iPhone, iOS 26+
+- **Languages:** English chrome, with full Arabic and other RTL content support in the editor
+- **Storage:** 100% local (Apple SwiftData). No accounts, no servers, no sign-in.
+- **Privacy:** No analytics, no tracking, no ads, no third-party SDKs. See [PRIVACY.md](PRIVACY.md).
+
+## Features at a glance
+
+- Per-block editor with headings, to-dos, bulleted &amp; numbered lists, toggles, quotes, code, and dividers
+- Folders, nested pages, and breadcrumb navigation
+- A dedicated Tasks tab for to-dos across all your pages
+- Daily note (optional, can be disabled)
+- Trash with 30-day recovery before permanent deletion
+- iOS Spotlight integration so notes are findable from the home screen
+- Designed for Dynamic Type (XS – AX5) and the iOS 26 Liquid Glass aesthetic
+- Right-to-left content support for Arabic and other RTL scripts
+
+## Privacy
+
 Mudawwin does not collect, transmit, or sell any of your data. Everything you write stays on your device.
 
-What we collect
-Nothing. Mudawwin has no accounts, no sign-in, no analytics, no tracking, no ads, and no third-party SDKs. We have no servers and we do not see your notes, tasks, folders, or any other content you create.
+The full policy is in **[PRIVACY.md](PRIVACY.md)** and is also published on GitHub Pages at:
 
-Where your data lives
-All your notes, tasks, folders, and settings are stored locally on your iPhone using Apple's SwiftData framework. If you have iCloud Backup enabled on your device, your Mudawwin data is included in that encrypted backup along with your other apps — that backup is between you and Apple, and we have no access to it.
+`https://darth-aziz.github.io/Privacy-Policy-Mudawwin/`
 
-Spotlight search
-Mudawwin adds your page titles and excerpts to your device's Spotlight index so you can find them from the iOS home screen. This index lives on your device. You can disable it at any time in the iOS Settings app under Siri & Search → Mudawwin.
+## Contact
 
-Sharing
-We do not share, sell, rent, or transmit your data to anyone, because we never receive it in the first place.
-
-Children
-Mudawwin is suitable for users of all ages and does not knowingly collect data from anyone, including children under 13.
-
-Permissions
-Mudawwin does not request access to your contacts, photos, microphone, camera, location, or health data.
-
-Future iCloud sync
-A future version of Mudawwin may offer optional iCloud sync so your notes appear on your other Apple devices. If and when that ships, sync will be opt-in, your data will travel only between your own devices through your private iCloud account, and this policy will be updated before the feature is enabled. Apple — not us — would handle that data under Apple's privacy terms.
-
-Changes
-If this policy changes, the new version will be posted here with an updated effective date. Material changes will also be noted in the app's release notes.
-
-Contact
-Questions about this policy? Email: aziizbinfahad@gmail.com
+Questions? Email **aziizbinfahad@gmail.com**.
